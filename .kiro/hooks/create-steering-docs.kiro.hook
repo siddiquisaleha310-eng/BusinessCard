@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Create Steering Docs",
+  "description": "Create steering documents for Android project",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "gradle build"
+  }
+}
